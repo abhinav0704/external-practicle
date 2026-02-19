@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            margin: auto;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #d9edf7;
+        }
+        caption {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <caption>College Weekly Timetable</caption>
+
+    <!-- Table Header -->
+    <tr>
+        <th rowspan="2">Day</th>
+        <th colspan="6">Time</th>
+    </tr>
+    <tr>
+        <th>9:00 - 10:00</th>
+        <th>10:00 - 11:00</th>
+        <th>11:00 - 12:00</th>
+        <th>12:00 - 1:00</th>
+        <th>1:00 - 2:00</th>
+        <th>2:00 - 3:00</th>
+    </tr>
+
+    <!-- Monday -->
+    <tr>
+        <th>Monday</th>
+        <td>Math</td>
+        <td>Physics</td>
+        <td>C++</td>
+        <td rowspan="5">LUNCH</td>
+        <td colspan="2">
+            <!-- Nested Table -->
+            <table width="100%">
+                <tr>
+                    <th>Lab</th>
+                    <th>Room</th>
+                </tr>
+                <tr>
+                    <td>Programming</td>
+                    <td>Lab-1</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+
+    <!-- Tuesday -->
+    <tr>
+        <th>Tuesday</th>
+        <td>English</td>
+        <td>Math</td>
+        <td>Physics</td>
+        <td colspan="2">Library</td>
+    </tr>
+
+    <!-- Wednesday -->
+    <tr>
+        <th>Wednesday</th>
+        <td>C++</td>
+        <td>Math</td>
+        <td>English</td>
+        <td colspan="2">Sports</td>
+    </tr>
+
+    <!-- Thursday -->
+    <tr>
+        <th>Thursday</th>
+        <td>Physics</td>
+        <td>C++</td>
+        <td>Math</td>
+        <td colspan="2">Seminar</td>
+    </tr>
+
+    <!-- Friday -->
+    <tr>
+        <th>Friday</th>
+        <td>English</td>
+        <td>Physics</td>
+        <td>C++</td>
+        <td colspan="2">Project Work</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
